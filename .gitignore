@@ -1,2 +1,3 @@
 /__pycache__/
 .mlops-freetrack-venv/
+.ignore
